@@ -1,0 +1,11 @@
+{
+  "package": "magpie-dclaw",
+  "name": "DClaw 龙虾",
+  "providers": [
+    "dclaw"
+  ],
+  "summary": {
+    "zh": "短信登录或直接用原生 API Key，请求直发 DClaw 模型网关；不启动客户端，也不注入 DClaw 的系统提示词。",
+    "en": "Sign in by SMS or plug in a native API key, then call the DClaw model gateway directly — no client process and none of DClaw's system prompts."
+  }
+}
